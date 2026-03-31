@@ -12,7 +12,10 @@
       "Bash(tail *)",
       "Bash(git init)",
       "Bash(git remote *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(gh *)"
     ]
   },
   "$version": 3
