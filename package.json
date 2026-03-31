@@ -1,0 +1,30 @@
+{
+  "name": "ai-employee-silver-tier",
+  "version": "1.0.0",
+  "description": "Personal AI Employee - Silver Tier Implementation",
+  "type": "module",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "start": "bash start_orchestrator.sh",
+    "watchers": "bash start_watchers.sh",
+    "demo": "python3 scripts/demo.py",
+    "email-mcp": "cd src/mcp_servers/email-mcp && npm start"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "automation",
+    "claude-code",
+    "obsidian",
+    "mcp",
+    "personal-assistant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

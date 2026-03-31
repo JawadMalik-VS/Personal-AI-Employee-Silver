@@ -1,0 +1,9 @@
+This is a demo document for AI Employee processing.
+
+The AI should:
+1. Read this document
+2. Understand the content
+3. Create appropriate action items
+4. Move to proper folder when complete
+
+This demonstrates the file drop workflow.

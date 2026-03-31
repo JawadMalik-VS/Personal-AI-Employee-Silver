@@ -1,0 +1,77 @@
+# AI Employee Project - Git Ignore
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# State files
+.ralph_state.json
+.state_*.json
+.processed_files.json
+
+# Credentials (CRITICAL - Never commit!)
+credentials.json
+token.json
+*.key
+*.pem
+.secrets/
+
+# Node modules (for MCP servers)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Test files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary
+tmp/
+temp/
+*.tmp

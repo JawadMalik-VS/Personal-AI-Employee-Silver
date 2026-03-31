@@ -1,0 +1,27 @@
+# AI Employee - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+watchdog>=3.0.0          # File system monitoring
+playwright>=1.40.0       # Browser automation (WhatsApp)
+# After install: playwright install chromium firefox
+requests>=2.31.0         # HTTP requests
+
+# Google API (Gmail integration)
+google-api-python-client>=2.111.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.2.0
+
+# Utilities
+python-dotenv>=1.0.0     # Environment variables
+pyyaml>=6.0.1            # YAML parsing for frontmatter
+rich>=13.7.0             # Terminal formatting
+
+# Optional: For production deployment
+# pm2>=0.4.0             # Process management
+# redis>=5.0.0           # Caching and state
+
+# Development
+# pytest>=7.4.0          # Testing
+# black>=23.12.0         # Code formatting
+# flake8>=7.0.0          # Linting

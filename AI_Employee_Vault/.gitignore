@@ -1,0 +1,43 @@
+# AI Employee Vault - Ignore Patterns
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# State files (auto-generated)
+.ralph_state.json
+.state_*.json
+.processed_files.json
+.orchestrator_config.json
+
+# Logs (keep structure, ignore content)
+Logs/*.log
+Logs/*.json
+
+# Temporary files
+*.tmp
+*.part
+*.crdownload
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
+npm-debug.log
+
+# Credentials (NEVER commit these!)
+credentials.json
+token.json
+*.key
+*.pem

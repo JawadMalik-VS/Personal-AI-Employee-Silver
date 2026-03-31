@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "node",
+      "args": ["/path/to/project2/project1/src/mcp_servers/email-mcp/index.js"],
+      "env": {
+        "GMAIL_CREDENTIALS_PATH": "/path/to/credentials.json",
+        "GMAIL_TOKEN_PATH": "/path/to/token.json"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/AI_Employee_Vault"]
+    }
+  }
+}
